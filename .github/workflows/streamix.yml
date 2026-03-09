@@ -1,0 +1,47 @@
+name: Streamix Android Build
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Generate Flutter project
+        run: flutter create streamix
+
+      - name: Replace generated app files
+        run: |
+          cp pubspec.yaml streamix/pubspec.yaml
+          cp main.dart streamix/lib/main.dart
+
+      - name: Install dependencies
+        working-directory: streamix
+        run: flutter pub get
+
+      - name: Build release APK
+        working-directory: streamix
+        run: flutter build apk --release
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: streamix-release-apk
+          path: streamix/build/app/outputs/flutter-apk/app-release.apk
