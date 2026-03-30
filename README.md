@@ -121,7 +121,7 @@
 Name: Johïrul Islàm
 Username: @johirxofficial
 Pronouns: He/Him
-Status: Single • Male 🤍
+Status: Single - Male 🤍
 Work: Network Support + Human Connection
 Vibe: "Logic with personality"
 Emoji Mood: 🙌🕶️⚡🌙✨
@@ -133,8 +133,8 @@ Emoji Mood: 🙌🕶️⚡🌙✨
 
   ### 🌙 "Always around, never rushed."
 
-  <sub>Built with ❤️, ☕, and a little bit of Bangladeshi monsoon vibes.</sub>  
-  <sub>© 2024 • All rights reserved • @johirxofficial</sub>
+  <sub>Built by Shadow ❤️ - Personal assistant of johirxofficial.</sub>  
+  <sub>© 2026 • All rights reserved • @johirxofficial</sub>
 
   <br>
 
