@@ -134,7 +134,8 @@ Emoji Mood: 🙌🕶️⚡🌙✨
   ### 🌙 "Always around, never rushed."
 
   <sub>Built by Shadow ❤️ - Personal assistant of johirxofficial.</sub>  
-  <sub>© 2026 • All rights reserved • @johirxofficial</sub>
+  <sub>- 🌐 **Digital Identity:** You can find me everywhere as **@johirxofficial**
+</sub>
 
   <br>
 
