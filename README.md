@@ -1,109 +1,143 @@
-# 👋 Hello, I'm Johir X Official
+<!--
+  ✨ Welcome to my GitHub Profile! ✨
+  Maintained with ❤️ by @johirxofficial
+-->
 
-> Passionate developer | Open Source Enthusiast | Tech Innovator
+<div align="center">
 
-Welcome to my GitHub! I'm a dedicated developer focused on creating innovative solutions and contributing to the open-source community.
+  ![Profile Avatar](https://avatars.githubusercontent.com/u/263008436?v=4)
+
+  # Johïrul Islàm <span style="font-size:1.2em">👋</span>
+  ### `@johirxofficial`
+
+  > *"Never replies fast, he replies final..! 🙌🕶️⚡"*
+
+  <div>
+    <img src="https://img.shields.io/badge/📍_Maijdee_Court-Chittagong-blue?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location">
+    <img src="https://img.shields.io/badge/🌍_GMT%2B6-Dhaka-green?style=for-the-badge" alt="Timezone">
+    <img src="https://img.shields.io/badge/🗣️_Bengali•English•Urdu-multilingual?style=for-the-badge&logo=language&logoColor=white" alt="Languages">
+  </div>
+
+  <br>
+
+  <div>
+    <a href="https://t.me/johirxofficial" target="_blank">
+      <img src="https://img.shields.io/badge/💬_Telegram-Message-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+    </a>
+    <a href="https://facebook.com/johirxofficial" target="_blank">
+      <img src="https://img.shields.io/badge/📘_Facebook-Message-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+    </a>
+    <a href="mailto:johirxofficial@gmail.com">
+      <img src="https://img.shields.io/badge/📧_Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    </a>
+  </div>
+
+  <br>
+
+  <div>
+    <img src="https://img.shields.io/badge/✨_Storyteller-FF6B6B?style=flat-square" alt="Storyteller">
+    <img src="https://img.shields.io/badge/🤖_Prompt_Engineer-4ECDC4?style=flat-square" alt="Prompt Engineer">
+    <img src="https://img.shields.io/badge/💻_Vibe_Coder-95E1D3?style=flat-square" alt="Vibe Coder">
+    <img src="https://img.shields.io/badge/🎧_Customer_Care-F38181?style=flat-square" alt="Customer Care">
+  </div>
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-- 💻 Full-stack developer with expertise in modern web technologies
-- 🎯 Passionate about clean code, best practices, and scalable architecture
-- 🌱 Constantly learning and exploring new technologies
-- 🤝 Open to collaboration and contributing to meaningful projects
-- 🎨 Interested in building beautiful and functional applications
+```txt
+👨‍💻 Bangladesh-based internet professional & creative storyteller
+🏠 Living in Maijdee Court, Chittagong | 🌾 Originally from Noakhali Sadar
+💼 Customer Care Executive @ Noakhali SuperNet Broadband (Since Jan 2024)
+🎨 Blending tech curiosity with expressive digital narratives
+✨ Passionate about prompt engineering, vibe coding & creative internet culture
+```
+
+<div align="center">
+  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="60" alt="coding">
+</div>
 
 ---
 
-## 🛠️ Tech Stack
-
-### Languages
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
----
-
-## 📊 GitHub Statistics
+## 💻 Featured Projects
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=johirxofficial&theme=radical&show_icons=true&include_all_commits=true&count_private=true)](https://github.com/johirxofficial)
+| Repository | Description | Tech/Stack |
+|------------|-------------|------------|
+| [**filoox-bdix-auto**](https://github.com/johirxofficial/filoox-bdix-auto) | 🎬 BDIX auto-streaming utility | `Live TV Channels` `BDIX` |
+| [**Toffee-Auto-Playlist**](https://github.com/johirxofficial/Toffee-Auto-Playlist) | 🎵 Smart playlist generator | `toffeelive.com` `API` |
+| [**mxonlive**](https://github.com/johirxofficial/mxonlive) | 📡 Live streaming helper tool | `App` `Web` |
+| [**crichd**](https://github.com/johirxofficial/crichd) | 🏏 Cricket live score tracker | `App` `Sports` |
+| [**webintoapp**](https://github.com/johirxofficial/webintoapp) | 📱 Web-to-App converter utility | `Android` `WebView` |
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=johirxofficial&theme=radical&layout=compact)](https://github.com/johirxofficial)
+</div>
+
+> 💡 *All projects are crafted with love, logic, and a little bit of vibe.* ✨
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+  [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/johirxofficial)
+  [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/johirxofficial)
+  [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johirxofficial@gmail.com)
+  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/johirxofficial)
+  [![X/Twitter](https://img.shields.io/badge/X/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/johirxofficial)
+  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/johirxofficial)
+
+  <br>
+
+  [![Website](https://img.shields.io/badge/🌐_Website-Online-38BDF8?style=flat-square)](https://johirxofficial.iam.bd)
+  [![Portfolio](https://img.shields.io/badge/📁_Portfolio-GitHub_Pages-818CF8?style=flat-square)](https://johirxofficial.github.io)
 
 </div>
 
 ---
 
-## 🎯 Featured Projects
-
-Coming soon! Check out my repositories for more projects.
-
----
-
-## 📚 Latest Blog Posts & Articles
-
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
----
-
-## 🌟 Highlights
-
-- ⭐ Open source contributor
-- 💡 Problem solver with a passion for innovation
-- 🎓 Continuous learner and tech enthusiast
-- 🚀 Always exploring new technologies and frameworks
-
----
-
-## 🤝 Connect With Me
+## 📊 GitHub Stats (Optional)
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/johirxofficial)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/johirxofficial)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/johirxofficial)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail)](mailto:your.email@example.com)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=aboutme)](https://yourportfolio.com)
+  <!-- Uncomment to enable live stats -->
+  <!--
+  <img src="https://github-readme-stats.vercel.app/api?username=johirxofficial&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=johirxofficial&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150">
+  -->
+
+  <img src="https://komarev.com/ghpvc/?username=johirxofficial&label=Profile+Views&color=0e75b6&style=flat" alt="Profile Views">
 
 </div>
 
 ---
 
-## 💬 Let's Collaborate!
+## 💬 Quick Facts
 
-I'm always interested in:
-- 🔗 Collaborating on exciting projects
-- 💭 Discussing ideas and technologies
-- 🤓 Contributing to open-source projects
-- 📞 Networking with fellow developers
-
-Feel free to reach out and let's build something amazing together! 🚀
+```yaml
+Name: Johïrul Islàm
+Username: @johirxofficial
+Pronouns: He/Him
+Status: Single • Male 🤍
+Work: Network Support + Human Connection
+Vibe: "Logic with personality"
+Emoji Mood: 🙌🕶️⚡🌙✨
+```
 
 ---
 
 <div align="center">
 
-**Thanks for visiting my profile! Happy coding! 💻**
+  ### 🌙 "Always around, never rushed."
 
-![Visitors](https://komarev.com/ghpvc/?username=johirxofficial&color=blueviolet)
+  <sub>Built with ❤️, ☕, and a little bit of Bangladeshi monsoon vibes.</sub>  
+  <sub>© 2024 • All rights reserved • @johirxofficial</sub>
+
+  <br>
+
+  [![Back to Top](https://img.shields.io/badge/⬆️_Back_to_Top-1a1a2e?style=for-the-badge)](#johïrul-islàm-)
 
 </div>
